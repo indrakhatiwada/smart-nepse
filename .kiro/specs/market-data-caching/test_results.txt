@@ -1,0 +1,8 @@
+===================================================== test session starts =====================================================
+platform linux -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- /home/indra/Desktop/bloom/be/test_venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default' -> deadline=None
+rootdir: /home/indra/Desktop/bloom/be
+configfile: pytest.ini
+plugins: hypothesis-6.151.6
+collected 17 items
